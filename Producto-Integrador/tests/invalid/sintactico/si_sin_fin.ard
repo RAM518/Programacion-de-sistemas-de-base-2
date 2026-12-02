@@ -1,0 +1,7 @@
+# Bloque 'si' que nunca se cierra con 'fin_si'.
+configurar pin 13 como salida
+configurar pin A0 como entrada
+
+leer sensor en A0 como luz
+si luz > 512 entonces
+    encender led 13
